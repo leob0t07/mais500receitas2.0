@@ -1,0 +1,6 @@
+{
+  "name": "+500 Receitas Saudáveis",
+  "description": "Página de vendas premium para o acervo de receitas sem açúcar, sem glúten e sem lactose da Chef Clarissa Reis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
